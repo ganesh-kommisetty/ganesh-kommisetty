@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Ganesh Kommisetty - Creative Developer. Building playful, interactive experiences on the web.">
+  <meta name="theme-color" content="#0a0e17">
+  <title>Ganesh Kommisetty — Creative Developer</title>
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=DM+Sans:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+
+  <!-- Styles -->
+  <link rel="stylesheet" href="styles.css">
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="Ganesh Kommisetty — Creative Developer">
+  <meta property="og:description" content="Building playful, interactive experiences on the web.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="assets/og-image.png">
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Ganesh Kommisetty — Creative Developer">
+  <meta name="twitter:description" content="Building playful, interactive experiences on the web.">
+</head>
+<body>
+  <!-- Reduced motion toggle (hidden, controlled by JS) -->
+  <input type="checkbox" id="reduced-motion-toggle" hidden>
+
+  <!-- Canvas Layer -->
+  <canvas id="canvas" aria-label="Interactive generative art background. Particles flow and respond to mouse movement. Click to spawn bursts. Press K for konami mode."></canvas>
+
+  <!-- Content Layer -->
+  <main id="content" class="content">
+    <!-- Hero / Name -->
+    <header class="hero">
+      <p class="hero-greeting" aria-hidden="true">Hey, I'm</p>
+      <h1 class="hero-name" id="hero-name">
+        <span class="name-part">Ganesh</span>
+        <span class="name-part">Kommisetty</span>
+      </h1>
+      <p class="hero-tagline">Creative Developer — Building playful, interactive experiences on the web</p>
+      <div class="hero-cta">
+        <a href="#projects" class="cta-btn cta-primary" data-label="View Projects">
+          <span>Explore Work</span>
+          <svg class="cta-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+        </a>
+        <a href="mailto:ganesh@example.com" class="cta-btn cta-secondary" data-label="Email Me">
+          <svg class="cta-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+          <span>Say Hello</span>
+        </a>
+      </div>
+    </header>
+
+    <!-- Projects Section -->
+    <section id="projects" class="projects-section" aria-labelledby="projects-heading">
+      <h2 id="projects-heading" class="section-title">Selected Work</h2>
+      <p class="section-subtitle">Projects I've built, broken, and learned from</p>
+
+      <div class="projects-grid" id="projects-grid" role="list">
+        <!-- Cards injected by JS -->
+      </div>
+    </section>
+
+    <!-- Footer / Links -->
+    <footer class="footer" id="contact">
+      <div class="footer-links" role="list" aria-label="Social links">
+        <a href="https://github.com/ganesh-kommisetty" target="_blank" rel="noopener noreferrer" class="footer-link" aria-label="GitHub" data-tooltip="GitHub">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 0C5.374 0 0 5.373 0 12c0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23A11.509 11.509 0 0112 5.803c1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576C20.566 21.797 24 17.3 24 12c0-6.627-5.373-12-12-12z"/></svg>
+        </a>
+        <a href="https://linkedin.com/in/ganesh-kommisetty" target="_blank" rel="noopener noreferrer" class="footer-link" aria-label="LinkedIn" data-tooltip="LinkedIn">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+        </a>
+        <a href="https://twitter.com/ganeshkommisetty" target="_blank" rel="noopener noreferrer" class="footer-link" aria-label="Twitter" data-tooltip="Twitter">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+        </a>
+        <a href="mailto:ganesh@example.com" class="footer-link" aria-label="Email" data-tooltip="Email">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+        </a>
+      </div>
+      <p class="footer-copy">Built with vanilla JS & CSS • <span id="year"></span> Ganesh Kommisetty</p>
+    </footer>
+  </main>
+
+  <!-- Konami indicator (hidden by default) -->
+  <div id="konami-indicator" class="konami-indicator" aria-live="polite" hidden>
+    <span class="konami-text">🎉 KONAMI MODE ACTIVATED 🎉</span>
+  </div>
+
+  <!-- Scripts -->
+  <script src="canvas.js"></script>
+  <script src="cards.js"></script>
+  <script src="easter-eggs.js"></script>
+  <script src="main.js"></script>
+</body>
+</html>
